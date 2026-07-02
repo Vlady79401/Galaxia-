@@ -1,0 +1,2 @@
+# Galaxia-
+PARA JORY
